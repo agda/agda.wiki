@@ -4,7 +4,12 @@ this section is a stub
 
 ## Related modules
 
-this section is a stub 
+this section is a stub
+
+## Related tools
+
++ [agda-mode](https://github.com/ice1000/agda-mode) for Rust + tokio
++ [agda-mode-vscode](https://github.com/banacorn/agda-mode-vscode) for VSCode
 
 ## Changelog 
 
