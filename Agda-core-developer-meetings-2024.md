@@ -5,7 +5,11 @@ Agenda:
 - Release 2.6.4.3
 - Dates AIM Spring 2024
 - PR type-based termination
+  * keep as PR for now, test with developments
+- PR polarity
+  * rebase, test with developments, merge individual commits
 - PR discrimination trees for instance search 
+  * postpone discussion until Amy joins
 - How do you use the Makefile?
 - PR Citation instructions #6444
 - PR ...
