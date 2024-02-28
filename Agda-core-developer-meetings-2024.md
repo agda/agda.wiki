@@ -20,5 +20,8 @@ Ad 2: AIM
 ---------
 
 Anton suggested dates:
-- 13-18 May
+- 13-18 May preferred
+  * 14 May: Stockholm-Gbg meeting
 - 3-8 June
+  * 3-4 June Chalmers: Division meeting
+  * 8-10 June ZuriHac: Jesper Agda tutorial
