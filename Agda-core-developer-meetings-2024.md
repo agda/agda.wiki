@@ -7,6 +7,7 @@ Agenda:
 - PR type-based termination
 - PR discrimination trees for instance search 
 - How do you use the Makefile?
+- PR Citation instructions #6444
 - PR ...
 - ...
 
