@@ -3,15 +3,17 @@
 Agenda:
 
 - Agda meeting 24-30 Nov 2025 hosted by Nicolas Pouillard
-  * ==> confirm with Nicolas
+  * => confirm with Nicolas
 
 - GitHub Actions
   * status 
     - asked IOG for maybe a paid organization
-    - Jesper will ask his research engineers about hosting CI
+    - => Jesper will ask his research engineers about hosting CI
   * workarounds
-    
+    - locally run `make test` and test build with GHCs 9.12 and 9.2
+    - run CI on your fork
   * how to get less dependent of GitHub (mirrors...)
+    - => look into `git-bug`
 
 - Recap of recent development work (55 PRs merged for 2.9.0):
   * Andras: performance (serialization, scope etc.)
