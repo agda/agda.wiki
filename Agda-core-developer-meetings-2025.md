@@ -1,4 +1,8 @@
+# 2025-09-03
+
 Agenda:
+
+- Agda meeting 24-30 Nov 2025 hosted by Nicolas Pouillard
 
 - GitHub Actions
   * status and work arounds
@@ -15,5 +19,3 @@ Agenda:
   * ...
 
 - Agda language server ?
-
-- Agda meeting 24-30 Nov 2025 hosted by Nicolas Pouillard
