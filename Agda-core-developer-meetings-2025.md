@@ -12,6 +12,7 @@ Agenda:
   * Amy: performance
   * Reed Mullanix (TOTBWF): performance
   * Lawrence / Naim: Nix
+  * ...
 
 - Agda language server ?
 
