@@ -15,4 +15,4 @@ Agenda:
 
 - Agda language server ?
 
-- Agda meeting Nov 2025
+- Agda meeting 24-30 Nov 2025 hosted by Nicolas Pouillard
