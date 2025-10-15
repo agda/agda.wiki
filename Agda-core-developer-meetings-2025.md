@@ -33,3 +33,6 @@ Agenda:
 - No meeting 2025-10-29 (Gothenburg-Stockholm Type Theory meeting)
 - Excused: NAD, Szumi
 
+Agenda:
+- AIM XLI approaching
+- GHC 9.14 forthcoming: consider releasing 2.9.0 then
