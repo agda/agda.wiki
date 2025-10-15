@@ -26,3 +26,10 @@ Agenda:
   * ...
 
 - Agda language server ?
+
+# 2025-10-15
+
+- No meeting 2025-10-01 (Peter Dybjer retirement workshop)
+- No meeting 2025-10-29 (Gothenburg-Stockholm Type Theory meeting)
+- Excused: NAD, Szumi
+
