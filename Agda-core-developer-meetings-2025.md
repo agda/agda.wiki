@@ -36,3 +36,12 @@ Agenda:
 Agenda:
 - AIM XLI approaching
 - GHC 9.14 forthcoming: consider releasing 2.9.0 then
+
+# 2025-11-12
+
+- AIM XLI sync
+- PRs on Emacs mode
+- Semantics of `--caching` 
+- Language design question around modules: https://github.com/agda/agda/issues/8191
+  * infix module application 
+  * relax naming restrictions for external modules
